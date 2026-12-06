@@ -1,12 +1,8 @@
-import { createElement, useLayoutEffect, useRef } from 'react';
-import gsap from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { createElement } from 'react';
 import {
     IconBrandGithubFilled,
     IconBrandLinkedinFilled,
 } from '@tabler/icons-react';
-
-gsap.registerPlugin(ScrollTrigger);
 
 const socialLinks = [
     {
@@ -24,31 +20,10 @@ const socialLinks = [
 ];
 
 export default function Socials() {
-    const sectionRef = useRef(null);
-
-    useLayoutEffect(() => {
-        const ctx = gsap.context(() => {
-            gsap.from('.socials-heading, .social-link', {
-                scrollTrigger: {
-                    trigger: sectionRef.current,
-                    start: 'top 82%',
-                    once: true,
-                },
-                y: 36,
-                opacity: 0,
-                duration: 0.8,
-                ease: 'power3.out',
-                stagger: 0.12,
-            });
-        }, sectionRef);
-
-        return () => ctx.revert();
-    }, []);
 
     return (
         <section
             id="socials"
-            ref={sectionRef}
             className="px-6 pb-24 pt-4"
         >
             <div className="mx-auto flex w-full max-w-7xl flex-col gap-10 border-t border-current/10 pt-10 md:flex-row md:items-end md:justify-between">

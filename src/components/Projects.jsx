@@ -5,6 +5,8 @@ import aiEmailImg from '@/src/assets/ai-email-assistant.png';
 import refinedGitHub from '@/src/assets/refinedGithub.svg';
 import travelBookingImg from '@/src/assets/travel-booking.png';
 import jobTrackerImg from '@/src/assets/job-tracker.png';
+import digitalWalletImg from '@/src/assets/digital-wallet.png';
+import productAvailabilityImg from '@/src/assets/dashboard.png';
 import { ChevronLeft, ChevronRight, Radio } from 'lucide-react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -19,10 +21,47 @@ export default function Projects() {
     const [activeFilter, setActiveFilter] = useState('All');
     const [pageIndex, setPageIndex] = useState(0);
 
-    const filters = ['All', 'Python', 'JS', 'TS'];
+    const filters = ['All', 'Python', 'Java', 'JS', 'TS'];
     const cardsPerPage = 4;
 
     const projects = [
+        {
+            title: 'Digital Wallet',
+            description: 'A full-stack digital wallet demonstrating practical engineering for reliable money movement. Users can manage USD, EUR, GBP, and JPY wallets, transfer funds by email, and review ledger-backed account activitys.',
+            techStack: ['React', 'Java', 'Spring Boot', 'PostgreSQL'],
+            category: 'Java',
+            githubUrl: 'https://github.com/seal-000/mini-wallet',
+            liveUrl: 'https://mini-wallet-liard.vercel.app/',
+            imageUrl: digitalWalletImg,
+        },
+        {
+            title: 'Travel Booking App',
+            description: 'A cloud-native application for searching, comparing, and filtering real-time flight data with automated CI/CD and container deployment.',
+            techStack: ['React', 'TypeScript', 'Node.js', 'Express', 'Docker', 'AWS', 'GitHub Actions', 'Duffel API'],
+            category: 'TS',
+            githubUrl: 'https://github.com/seal-000/travel-booking-app',
+            liveUrl: '#',
+            imageUrl: travelBookingImg,
+        },
+        {
+            title: 'Job Tracker',
+            description: 'A server-rendered web application for tracking job applications and interview status, featuring transactional integrity and comprehensive integration testing.',
+            techStack: ['Node.js', 'Express', 'PostgreSQL', 'JavaScript', 'EJS', 'Jest', 'Supertest', 'Nodemailer'],
+            category: 'JS',
+            githubUrl: 'https://github.com/seal-000/job-tracker-app',
+            liveUrl: 'https://job-tracker-app-delta-six.vercel.app/',
+            imageUrl: jobTrackerImg,
+        },
+        {
+            title: 'Product Availability Monitor',
+            description: 'A desktop app for tracking whether a product is available on a retailer or product page and alerting you when availability changes.',
+            techStack: ['Python', 'PyQt6', 'Selenium', 'JSON-LD', 'Twilio API', 'SMTP', 'OS Keyring'],
+            category: 'Python',
+            githubUrl: 'https://github.com/seal-000/product-availability-monitor',
+            liveUrl: '#',
+            imageUrl: productAvailabilityImg,
+
+        },
         {
             title: 'DND Character Creator',
             description: 'A full-stack web application for creating and customizing Dungeons & Dragons characters with real-time updates and image upload capabilities.',
@@ -58,25 +97,9 @@ export default function Projects() {
             githubUrl: 'https://github.com/seal-000/ai_email_assistant',
             liveUrl: '#',
             imageUrl: aiEmailImg,
-        },
-        {
-            title: 'Travel Booking App',
-            description: 'A cloud-native application for searching, comparing, and filtering real-time flight data with automated CI/CD and container deployment.',
-            techStack: ['React', 'TypeScript', 'Node.js', 'Express', 'Docker', 'AWS', 'GitHub Actions', 'Duffel API'],
-            category: 'TS',
-            githubUrl: 'https://github.com/seal-000/travel-booking-app',
-            liveUrl: '#',
-            imageUrl: travelBookingImg,
-        },
-        {
-            title: 'Job Tracker',
-            description: 'A server-rendered web application for tracking job applications and interview status, featuring transactional integrity and comprehensive integration testing.',
-            techStack: ['Node.js', 'Express', 'PostgreSQL', 'JavaScript', 'EJS', 'Jest', 'Supertest', 'Nodemailer'],
-            category: 'JS',
-            githubUrl: 'https://github.com/seal-000/job-tracker-app',
-            liveUrl: 'https://job-tracker-app-delta-six.vercel.app/',
-            imageUrl: jobTrackerImg,
-        },
+        }
+        
+
     ];
 
     const filteredProjects = activeFilter === 'All'

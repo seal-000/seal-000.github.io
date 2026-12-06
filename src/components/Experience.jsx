@@ -6,12 +6,11 @@ export default function Experience() {
             company: "Nunsys",
             location: "Remote",
             role: "Software Engineer",
-            date: "April 2025 - Present",
+            date: "April 2025 - November 2026",
             description: [
-                "Developed 34 Power Automate flows and a Power Apps application for an enterprise manufacturing client, automating manual business workflows and reducing operational overhead across key business processes",
-                "Built and integrated 4 React components into Power Apps using the PCF framework, enhancing UI interactivity for a factory floor business application",
-                'Implemented integrations between Dynamics 365 Business Central and Microsoft 365 services to extend application functionality for client-specific business operations',
-                'Managed and completed 20+ development work items across sprint cycles in Azure DevOps, consistently delivering tasks on time within an 11-person cross-functional team'
+                "Engineered and documented a React/TypeScript time-tracking app on Power Apps and Dataverse with separate employee and admin roles, plus admin tools to edit time records and manage time records for 250 employees",
+                "Implemented 8 REST API integrations for Dynamics 365 Business Central (AL), exposing staging tables as endpoints and posting shop-floor output, scrap, downtime, and consumption entries to the correct journals; processed 850+ records per shift with automated error logging for failed rows",
+                'Owned CI/CD for Power Platform and AL solutions, managing source control and release pipelines in Azure DevOps across dev/test/prod environments'
             ]
 
         },
@@ -21,9 +20,9 @@ export default function Experience() {
             role: "Software Engineer Intern",
             date: "July 2022 - August 2022",
             description: [
-                'Built a fully functional web-based solitaire game from scratch using JavaScript, HTML, and CSS, implementing interactive drag-and-drop card mechanics',
-                'Redesigned a podcast application UI in Figma and developed cross-platform mobile builds for iOS and Android using Xamarin',
-                'Collaborated with a 5-person team to improve mobile and web application responsiveness and UX across multiple features'
+                'Programmed a web-based Solitaire game using JavaScript, HTML, and CSS, featuring click-to-draw card mechanics and background audio',
+                'Created a responsive Bootstrap layout that condenses card piles to fit any screen; adopted as the onboarding reference for a 14-person intern cohort',
+                'Redesigned 8 UX/UI screens for a podcast app in Figma, streamlining navigation across key user journeys and incorporating iterative feedback from the owner, co-owner, and development team'
             ]
 
         }

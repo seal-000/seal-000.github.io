@@ -51,10 +51,9 @@ export default function About() {
         <div className="w-full md:w-1/2 flex flex-col gap-4">
           <h2 className="text-5xl md:text-6xl font-display font-medium tracking-tighter uppercase leading-[0.85]">About Me</h2>
           <p className="text-lg opacity-80">
-           Graduated with a B.A. in Computer Science from CUNY Queens College.
-           I enjoy learning UX/UI design in my free time. 
-           Currently working at NUNSYS as a Software Engineer focused on Power Platform and Dynamics 365,
-           building and customizing business applications.
+           Full-stack software engineer based in New York City, with a B.A. in Computer Science (minor in Graphic Design) from CUNY Queens College.
+           At NUNSYS, I built employee-facing tools with React, TypeScript, Power Platform, and Dynamics 365 Business Central. 
+          
           </p>
         </div>
       </div>
