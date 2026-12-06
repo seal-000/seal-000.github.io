@@ -31,7 +31,7 @@ export default function About() {
           <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
         </span>
         <span className="text-sm uppercase tracking-[0.2em] font-bold opacity-80">
-          Currently located at New York City
+          Based in New York City
         </span>
       </div>
 

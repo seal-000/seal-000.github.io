@@ -5,7 +5,7 @@ export default function Experience() {
         {
             company: "Nunsys",
             location: "Remote",
-            role: "Software Engineer",
+            role: "Software Developer",
             date: "April 2025 - November 2026",
             description: [
                 "Engineered and documented a React/TypeScript time-tracking app on Power Apps and Dataverse with separate employee and admin roles, plus admin tools to edit time records and manage time records for 250 employees",
